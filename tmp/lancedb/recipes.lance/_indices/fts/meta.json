@@ -1,0 +1,74 @@
+{
+  "index_settings": {
+    "docstore_compression": "lz4",
+    "docstore_blocksize": 16384
+  },
+  "segments": [
+    {
+      "segment_id": "e5d6defe-e112-45db-a579-5124d4f53bf6",
+      "max_doc": 7,
+      "deletes": null
+    },
+    {
+      "segment_id": "facbade5-fe11-4e85-b934-e2e233a79981",
+      "max_doc": 1,
+      "deletes": null
+    },
+    {
+      "segment_id": "79eb5a0f-64b1-4d80-86bf-67c94c5d6f7b",
+      "max_doc": 1,
+      "deletes": null
+    },
+    {
+      "segment_id": "f638fc00-0856-4f83-8e04-b321261eb105",
+      "max_doc": 1,
+      "deletes": null
+    },
+    {
+      "segment_id": "4f537ac4-2e01-4b80-9f27-42aa5341fc75",
+      "max_doc": 1,
+      "deletes": null
+    },
+    {
+      "segment_id": "9440db59-77e2-4dd9-acfc-773969ac7dcb",
+      "max_doc": 1,
+      "deletes": null
+    },
+    {
+      "segment_id": "30ad682f-ca2c-4435-8946-678a34473426",
+      "max_doc": 1,
+      "deletes": null
+    },
+    {
+      "segment_id": "d8034a27-04f7-4442-b119-40e9cf7fe9c2",
+      "max_doc": 1,
+      "deletes": null
+    }
+  ],
+  "schema": [
+    {
+      "name": "doc_id",
+      "type": "i64",
+      "options": {
+        "indexed": false,
+        "fieldnorms": false,
+        "fast": false,
+        "stored": true
+      }
+    },
+    {
+      "name": "payload",
+      "type": "text",
+      "options": {
+        "indexing": {
+          "record": "position",
+          "fieldnorms": true,
+          "tokenizer": "default"
+        },
+        "stored": true,
+        "fast": false
+      }
+    }
+  ],
+  "opstamp": 22
+}
